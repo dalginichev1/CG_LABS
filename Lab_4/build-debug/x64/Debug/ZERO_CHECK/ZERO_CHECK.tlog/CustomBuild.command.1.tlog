@@ -1,0 +1,10 @@
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\CMAKEFILES\1CB670A33015B2DD515317743F8CA917\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4 -BC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/vulkan-starter-app.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

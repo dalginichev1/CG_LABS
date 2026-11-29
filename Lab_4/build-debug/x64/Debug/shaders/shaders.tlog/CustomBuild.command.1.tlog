@@ -1,0 +1,68 @@
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\CMAKEFILES\E5C81C69AE144F1BDC605C2807E8C70B\SHADER.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/shader.frag -o C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/shader.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\CMAKEFILES\E5C81C69AE144F1BDC605C2807E8C70B\SHADER.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/shader.vert -o C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/shader.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\CMAKEFILES\E5C81C69AE144F1BDC605C2807E8C70B\SHADOW.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/shadow.vert -o C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/shadow.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\CMAKEFILES\E5C81C69AE144F1BDC605C2807E8C70B\UNLIT.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/unlit.frag -o C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/unlit.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\CMAKEFILES\E5C81C69AE144F1BDC605C2807E8C70B\UNLIT.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/unlit.vert -o C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/shaders/unlit.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\CMAKEFILES\1CB670A33015B2DD515317743F8CA917\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4 -BC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug --check-stamp-file C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

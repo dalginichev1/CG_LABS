@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\2cd1b395afb1cff7ba43df623a795b34\vulkanmemoryallocator-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\279df2af1194ce435c00dc46ff2d99f8\vulkanmemoryallocator-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\28c2c832e58d474fa6ff9138f6be799c\vulkanmemoryallocator-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\vulkanmemoryallocator-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0C52DDAE-A37E-3C5B-86A4-9AE63C1531B9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\tools\generate_textures.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{25213F47-DA04-35EB-BAE3-9EA75BA66BAB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

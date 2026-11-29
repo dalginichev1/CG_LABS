@@ -1,0 +1,14 @@
+# Target labels
+ vk-bootstrap-populate
+# Source files and their labels
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/e2deea14bb8b6daa517db68894891be0/vk-bootstrap-populate.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/c8d182a1600bb25223a71331b5358be5/vk-bootstrap-populate-complete.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-build.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-configure.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-download.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-install.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-mkdir.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-patch.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-test.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/3fe073e51c342afddeef855f63e41b10/vk-bootstrap-populate-update.rule

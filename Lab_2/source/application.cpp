@@ -16,11 +16,6 @@
 
 namespace application {
 namespace {
-
-// ---------------------------------------------------------------------------
-// Данные, передаваемые в шейдеры (раскладка совпадает с std140 / std430)
-// ---------------------------------------------------------------------------
-
 struct Vertex {
   glm::vec3 pos;
   glm::vec3 normal;
@@ -677,7 +672,6 @@ void drawSpotLightsUI() {
       ImGui::SliderFloat("Внутренний угол", &l.inner_angle, 0.0f, 80.0f,
                          "%.1f°");
       ImGui::SliderFloat("Внешний угол", &l.outer_angle, 0.0f, 80.0f, "%.1f°");
-      // Внутренний угол не может превышать внешний
       l.inner_angle = std::min(l.inner_angle, l.outer_angle);
 
       ImGui::Checkbox("Движение по кругу (следит за центром)", &l.animate);
@@ -761,11 +755,8 @@ void initializeScene() {
   spot_lights.push_back(spot);
 }
 
-} // namespace
+} 
 
-// ---------------------------------------------------------------------------
-// Жизненный цикл приложения
-// ---------------------------------------------------------------------------
 
 bool initialize() {
   auto &ctx = graphics::internal::context;

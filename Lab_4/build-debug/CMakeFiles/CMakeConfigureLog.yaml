@@ -1,0 +1,2643 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.4.1+9a89d02ff for .NET Framework
+      Сборка начата 29.11.2026 22:07:58.
+      Проект "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\4.4.3\\CompilerIdC\\CompilerIdC.vcxproj" в узле 1 (целевые объекты по умолчанию).
+      PrepareForBuild:
+        Создание каталога "Debug\\".
+        Создание каталога "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Создание "Debug\\CompilerIdC.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\4.4.3\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Файл "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" удаляется.
+        Обращение к "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Сборка проекта "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\4.4.3\\CompilerIdC\\CompilerIdC.vcxproj" завершена (целевые объекты по умолчанию).
+      
+      Сборка успешно завершена.
+          Предупреждений: 0
+          Ошибок: 0
+      
+      Прошло времени 00:00:00.78
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/4.4.3/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:102 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lld-link"
+      - "C:/VulkanSDK/1.4.357.0/Bin/lld-link.com"
+      - "C:/VulkanSDK/1.4.357.0/Bin/lld-link.exe"
+      - "C:/VulkanSDK/1.4.357.0/Bin/lld-link"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link"
+      - "C:/Program Files/Google/Chrome/Application/lld-link.com"
+      - "C:/Program Files/Google/Chrome/Application/lld-link.exe"
+      - "C:/Program Files/Google/Chrome/Application/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Program Files/Tesseract-OCR/lld-link.com"
+      - "C:/Program Files/Tesseract-OCR/lld-link.exe"
+      - "C:/Program Files/Tesseract-OCR/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/lld-link"
+      - "C:/Python311/lld-link.com"
+      - "C:/Python311/lld-link.exe"
+      - "C:/Python311/lld-link"
+      - "C:/Python311/Scripts/lld-link.com"
+      - "C:/Python311/Scripts/lld-link.exe"
+      - "C:/Python311/Scripts/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/WSL/lld-link.com"
+      - "C:/Program Files/WSL/lld-link.exe"
+      - "C:/Program Files/WSL/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/mt"
+      - "C:/VulkanSDK/1.4.357.0/Bin/mt.com"
+      - "C:/VulkanSDK/1.4.357.0/Bin/mt.exe"
+      - "C:/VulkanSDK/1.4.357.0/Bin/mt"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/mt.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/mt.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/mt"
+      - "C:/Program Files/Google/Chrome/Application/mt.com"
+      - "C:/Program Files/Google/Chrome/Application/mt.exe"
+      - "C:/Program Files/Google/Chrome/Application/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Program Files/Tesseract-OCR/mt.com"
+      - "C:/Program Files/Tesseract-OCR/mt.exe"
+      - "C:/Program Files/Tesseract-OCR/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/mt.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/mt.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/mt"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/mt.com"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/mt.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/mt"
+      - "C:/Python311/mt.com"
+      - "C:/Python311/mt.exe"
+      - "C:/Python311/mt"
+      - "C:/Python311/Scripts/mt.com"
+      - "C:/Python311/Scripts/mt.exe"
+      - "C:/Python311/Scripts/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Program Files/WSL/mt.com"
+      - "C:/Program Files/WSL/mt.exe"
+      - "C:/Program Files/WSL/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/mt"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/mt.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/mt.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.4.1+9a89d02ff for .NET Framework
+      Сборка начата 29.11.2026 22:07:59.
+      Проект "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\4.4.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" в узле 1 (целевые объекты по умолчанию).
+      PrepareForBuild:
+        Создание каталога "Debug\\".
+        Создание каталога "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Создание "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\4.4.3\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Файл "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" удаляется.
+        Обращение к "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Сборка проекта "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\4.4.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" завершена (целевые объекты по умолчанию).
+      
+      Сборка успешно завершена.
+          Предупреждений: 0
+          Ошибок: 0
+      
+      Прошло времени 00:00:00.51
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/4.4.3/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/Hostx64/x64/lld-link"
+      - "C:/VulkanSDK/1.4.357.0/Bin/lld-link.com"
+      - "C:/VulkanSDK/1.4.357.0/Bin/lld-link.exe"
+      - "C:/VulkanSDK/1.4.357.0/Bin/lld-link"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/lld-link"
+      - "C:/Program Files/Google/Chrome/Application/lld-link.com"
+      - "C:/Program Files/Google/Chrome/Application/lld-link.exe"
+      - "C:/Program Files/Google/Chrome/Application/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Program Files/Tesseract-OCR/lld-link.com"
+      - "C:/Program Files/Tesseract-OCR/lld-link.exe"
+      - "C:/Program Files/Tesseract-OCR/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/lld-link"
+      - "C:/Python311/lld-link.com"
+      - "C:/Python311/lld-link.exe"
+      - "C:/Python311/lld-link"
+      - "C:/Python311/Scripts/lld-link.com"
+      - "C:/Python311/Scripts/lld-link.exe"
+      - "C:/Python311/Scripts/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/WSL/lld-link.com"
+      - "C:/Program Files/WSL/lld-link.exe"
+      - "C:/Program Files/WSL/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/lld-link"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:592 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:565 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/"
+    searched_directories:
+      - "C:/VulkanSDK/1.4.357.0/Bin/rc.com"
+      - "C:/VulkanSDK/1.4.357.0/Bin/rc.exe"
+      - "C:/VulkanSDK/1.4.357.0/Bin/rc"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/rc.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/rc.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/rc"
+      - "C:/Program Files/Google/Chrome/Application/rc.com"
+      - "C:/Program Files/Google/Chrome/Application/rc.exe"
+      - "C:/Program Files/Google/Chrome/Application/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Program Files/Tesseract-OCR/rc.com"
+      - "C:/Program Files/Tesseract-OCR/rc.exe"
+      - "C:/Program Files/Tesseract-OCR/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/rc.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/rc.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/rc"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/rc.com"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/rc.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/rc"
+      - "C:/Python311/rc.com"
+      - "C:/Python311/rc.exe"
+      - "C:/Python311/rc"
+      - "C:/Python311/Scripts/rc.com"
+      - "C:/Python311/Scripts/rc.exe"
+      - "C:/Python311/Scripts/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/WSL/rc.com"
+      - "C:/Program Files/WSL/rc.exe"
+      - "C:/Program Files/WSL/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/rc"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/rc.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/rc.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/rc.com"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/rc.exe"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/rc"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/rc.com"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/rc.exe"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/rc"
+      - "C:/Program Files (x86)/vulkan-starter-app/rc.com"
+      - "C:/Program Files (x86)/vulkan-starter-app/rc.exe"
+      - "C:/Program Files (x86)/vulkan-starter-app/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/vulkan-starter-app"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-u4nm12"
+      binary: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-u4nm12"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-u4nm12'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2d54f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.4.1+9a89d02ff for .NET Framework
+        Сборка начата 29.11.2026 22:08:00.
+        Проект "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-u4nm12\\cmTC_2d54f.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-u4nm12\\Debug\\".
+          Создание каталога "cmTC_2d54f.dir\\Debug\\cmTC_2d54f.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_2d54f.dir\\Debug\\cmTC_2d54f.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2d54f.dir\\Debug\\\\" /Fd"cmTC_2d54f.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.34.31942 для x64
+          CMakeCCompilerABI.c
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2d54f.dir\\Debug\\\\" /Fd"cmTC_2d54f.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-u4nm12\\Debug\\cmTC_2d54f.exe" /INCREMENTAL /ILK:"cmTC_2d54f.dir\\Debug\\cmTC_2d54f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-u4nm12/Debug/cmTC_2d54f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-u4nm12/Debug/cmTC_2d54f.lib" /MACHINE:X64  /machine:x64 cmTC_2d54f.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_2d54f.vcxproj -> C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-u4nm12\\Debug\\cmTC_2d54f.exe
+        FinalizeBuildStatus:
+          Файл "cmTC_2d54f.dir\\Debug\\cmTC_2d54f.tlog\\unsuccessfulbuild" удаляется.
+          Обращение к "cmTC_2d54f.dir\\Debug\\cmTC_2d54f.tlog\\cmTC_2d54f.lastbuildstate".
+        Сборка проекта "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-u4nm12\\cmTC_2d54f.vcxproj" завершена (целевые объекты по умолчанию).
+        
+        Сборка успешно завершена.
+            Предупреждений: 0
+            Ошибок: 0
+        
+        Прошло времени 00:00:00.45
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-u4nm12\\Debug\\cmTC_2d54f.exe" /INCREMENTAL /ILK:"cmTC_2d54f.dir\\Debug\\cmTC_2d54f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-u4nm12/Debug/cmTC_2d54f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-u4nm12/Debug/cmTC_2d54f.lib" /MACHINE:X64  /machine:x64 cmTC_2d54f.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.34.31942.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-7p6gtq"
+      binary: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-7p6gtq"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-7p6gtq'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_297c4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.4.1+9a89d02ff for .NET Framework
+        Сборка начата 29.11.2026 22:08:01.
+        Проект "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-7p6gtq\\cmTC_297c4.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-7p6gtq\\Debug\\".
+          Создание каталога "cmTC_297c4.dir\\Debug\\cmTC_297c4.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_297c4.dir\\Debug\\cmTC_297c4.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_297c4.dir\\Debug\\\\" /Fd"cmTC_297c4.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.34.31942 для x64
+          CMakeCXXCompilerABI.cpp
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_297c4.dir\\Debug\\\\" /Fd"cmTC_297c4.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-7p6gtq\\Debug\\cmTC_297c4.exe" /INCREMENTAL /ILK:"cmTC_297c4.dir\\Debug\\cmTC_297c4.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-7p6gtq/Debug/cmTC_297c4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-7p6gtq/Debug/cmTC_297c4.lib" /MACHINE:X64  /machine:x64 cmTC_297c4.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_297c4.vcxproj -> C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-7p6gtq\\Debug\\cmTC_297c4.exe
+        FinalizeBuildStatus:
+          Файл "cmTC_297c4.dir\\Debug\\cmTC_297c4.tlog\\unsuccessfulbuild" удаляется.
+          Обращение к "cmTC_297c4.dir\\Debug\\cmTC_297c4.tlog\\cmTC_297c4.lastbuildstate".
+        Сборка проекта "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-7p6gtq\\cmTC_297c4.vcxproj" завершена (целевые объекты по умолчанию).
+        
+        Сборка успешно завершена.
+            Предупреждений: 0
+            Ошибок: 0
+        
+        Прошло времени 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-7p6gtq\\Debug\\cmTC_297c4.exe" /INCREMENTAL /ILK:"cmTC_297c4.dir\\Debug\\cmTC_297c4.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-7p6gtq/Debug/cmTC_297c4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-7p6gtq/Debug/cmTC_297c4.lib" /MACHINE:X64  /machine:x64 cmTC_297c4.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.34.31933/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.34.31942.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindVulkan.cmake:453 (find_path)"
+      - "CMakeLists.txt:79 (find_package)"
+    mode: "path"
+    variable: "Vulkan_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "vulkan/vulkan.h"
+    candidate_directories:
+      - "C:/VulkanSDK/1.4.357.0/include/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/include/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/include/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/include/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/vulkan-starter-app/include/"
+      - "C:/Program Files (x86)/vulkan-starter-app/"
+    found: "C:/VulkanSDK/1.4.357.0/include/"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/vulkan-starter-app"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindVulkan.cmake:460 (find_library)"
+      - "CMakeLists.txt:79 (find_package)"
+    mode: "library"
+    variable: "Vulkan_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "vulkan-1"
+    candidate_directories:
+      - "C:/VulkanSDK/1.4.357.0/lib/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/lib/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/vulkan-starter-app/lib/"
+      - "C:/Program Files (x86)/vulkan-starter-app/"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/"
+      - "/bin/"
+    found: "C:/VulkanSDK/1.4.357.0/Lib/vulkan-1.lib"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/vulkan-starter-app/bin"
+        - "C:/Program Files/CMake/bin"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindVulkan.cmake:493 (find_program)"
+      - "CMakeLists.txt:79 (find_package)"
+    mode: "program"
+    variable: "Vulkan_GLSLC_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "glslc"
+    candidate_directories:
+      - "C:/VulkanSDK/1.4.357.0/bin/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/"
+    searched_directories:
+      - "C:/VulkanSDK/1.4.357.0/bin/glslc.com"
+    found: "C:/VulkanSDK/1.4.357.0/Bin/glslc.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/vulkan-starter-app"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindVulkan.cmake:501 (find_program)"
+      - "CMakeLists.txt:79 (find_package)"
+    mode: "program"
+    variable: "Vulkan_GLSLANG_VALIDATOR_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "glslangValidator"
+    candidate_directories:
+      - "C:/VulkanSDK/1.4.357.0/bin/"
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/"
+    searched_directories:
+      - "C:/VulkanSDK/1.4.357.0/bin/glslangValidator.com"
+    found: "C:/VulkanSDK/1.4.357.0/Bin/glslangValidator.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/vulkan-starter-app"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindGit.cmake:111 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent.cmake:1889 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent.cmake:2160 (cmake_language)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
+      - "CMakeLists.txt:86 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git.cmd"
+      - "git"
+    candidate_directories:
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Atlassian/SourceTree/git_local/bin/"
+    searched_directories:
+      - "C:/VulkanSDK/1.4.357.0/Bin/git.cmd.com"
+      - "C:/VulkanSDK/1.4.357.0/Bin/git.cmd.exe"
+      - "C:/VulkanSDK/1.4.357.0/Bin/git.cmd"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/git.cmd.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/git.cmd"
+      - "C:/Program Files/Google/Chrome/Application/git.cmd.com"
+      - "C:/Program Files/Google/Chrome/Application/git.cmd.exe"
+      - "C:/Program Files/Google/Chrome/Application/git.cmd"
+      - "C:/Windows/System32/git.cmd.com"
+      - "C:/Windows/System32/git.cmd.exe"
+      - "C:/Windows/System32/git.cmd"
+      - "C:/Program Files/Tesseract-OCR/git.cmd.com"
+      - "C:/Program Files/Tesseract-OCR/git.cmd.exe"
+      - "C:/Program Files/Tesseract-OCR/git.cmd"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.cmd.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.cmd.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.cmd"
+      - "C:/Program Files/dotnet/git.cmd.com"
+      - "C:/Program Files/dotnet/git.cmd.exe"
+      - "C:/Program Files/dotnet/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/git.cmd"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/git.cmd.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/git.cmd.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/git.cmd"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/git.cmd.com"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/git.cmd.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/git.cmd"
+      - "C:/Python311/git.cmd.com"
+      - "C:/Python311/git.cmd.exe"
+      - "C:/Python311/git.cmd"
+      - "C:/Python311/Scripts/git.cmd.com"
+      - "C:/Python311/Scripts/git.cmd.exe"
+      - "C:/Python311/Scripts/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/git.cmd"
+      - "C:/Program Files/Git/cmd/git.cmd.com"
+      - "C:/Program Files/Git/cmd/git.cmd.exe"
+      - "C:/Program Files/Git/cmd/git.cmd"
+      - "C:/Program Files/CMake/bin/git.cmd.com"
+      - "C:/Program Files/CMake/bin/git.cmd.exe"
+      - "C:/Program Files/CMake/bin/git.cmd"
+      - "C:/Program Files/WSL/git.cmd.com"
+      - "C:/Program Files/WSL/git.cmd.exe"
+      - "C:/Program Files/WSL/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/git.cmd"
+      - "C:/Program Files/bin/git.cmd.com"
+      - "C:/Program Files/bin/git.cmd.exe"
+      - "C:/Program Files/bin/git.cmd"
+      - "C:/Program Files/sbin/git.cmd.com"
+      - "C:/Program Files/sbin/git.cmd.exe"
+      - "C:/Program Files/sbin/git.cmd"
+      - "C:/Program Files/git.cmd.com"
+      - "C:/Program Files/git.cmd.exe"
+      - "C:/Program Files/git.cmd"
+      - "C:/Program Files (x86)/bin/git.cmd.com"
+      - "C:/Program Files (x86)/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/bin/git.cmd"
+      - "C:/Program Files (x86)/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/sbin/git.cmd"
+      - "C:/Program Files (x86)/git.cmd.com"
+      - "C:/Program Files (x86)/git.cmd.exe"
+      - "C:/Program Files (x86)/git.cmd"
+      - "C:/Program Files/CMake/bin/git.cmd.com"
+      - "C:/Program Files/CMake/bin/git.cmd.exe"
+      - "C:/Program Files/CMake/bin/git.cmd"
+      - "C:/Program Files/CMake/sbin/git.cmd.com"
+      - "C:/Program Files/CMake/sbin/git.cmd.exe"
+      - "C:/Program Files/CMake/sbin/git.cmd"
+      - "C:/Program Files/CMake/git.cmd.com"
+      - "C:/Program Files/CMake/git.cmd.exe"
+      - "C:/Program Files/CMake/git.cmd"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/git.cmd.com"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/git.cmd"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/git.cmd"
+      - "C:/Program Files (x86)/vulkan-starter-app/git.cmd.com"
+      - "C:/Program Files (x86)/vulkan-starter-app/git.cmd.exe"
+      - "C:/Program Files (x86)/vulkan-starter-app/git.cmd"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd"
+      - "C:/VulkanSDK/1.4.357.0/Bin/git.com"
+      - "C:/VulkanSDK/1.4.357.0/Bin/git.exe"
+      - "C:/VulkanSDK/1.4.357.0/Bin/git"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/git.com"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/git.exe"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/git"
+      - "C:/Program Files/Google/Chrome/Application/git.com"
+      - "C:/Program Files/Google/Chrome/Application/git.exe"
+      - "C:/Program Files/Google/Chrome/Application/git"
+      - "C:/Windows/System32/git.com"
+      - "C:/Windows/System32/git.exe"
+      - "C:/Windows/System32/git"
+      - "C:/Program Files/Tesseract-OCR/git.com"
+      - "C:/Program Files/Tesseract-OCR/git.exe"
+      - "C:/Program Files/Tesseract-OCR/git"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/git"
+      - "C:/Program Files/dotnet/git.com"
+      - "C:/Program Files/dotnet/git.exe"
+      - "C:/Program Files/dotnet/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/git"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/git.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/git.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/git"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/git.com"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/git.exe"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/git"
+      - "C:/Python311/git.com"
+      - "C:/Python311/git.exe"
+      - "C:/Python311/git"
+      - "C:/Python311/Scripts/git.com"
+      - "C:/Python311/Scripts/git.exe"
+      - "C:/Python311/Scripts/git"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/git.com"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/git.exe"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/git"
+      - "C:/Program Files/Git/cmd/git.com"
+    found: "C:/Program Files/Git/cmd/git.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/vulkan-starter-app"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:81 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "build-debug/_deps/glfw-src/CMakeLists.txt:48 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-e7rxct"
+      binary: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-e7rxct"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-e7rxct'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ed036.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.4.1+9a89d02ff for .NET Framework
+        Сборка начата 29.11.2026 22:08:11.
+        Проект "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\cmTC_ed036.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\Debug\\".
+          Создание каталога "cmTC_ed036.dir\\Debug\\cmTC_ed036.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_ed036.dir\\Debug\\cmTC_ed036.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ed036.dir\\Debug\\\\" /Fd"cmTC_ed036.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\src.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.34.31942 для x64
+          src.c
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ed036.dir\\Debug\\\\" /Fd"cmTC_ed036.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\src.c"
+        C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\src.c(1,10): fatal  error C1083: Не удается открыть файл включение: pthread.h: No such file or directory, [C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\cmTC_ed036.vcxproj]
+        Сборка проекта "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\cmTC_ed036.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+        
+        Ошибка сборки.
+        
+        "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\cmTC_ed036.vcxproj" (целевой объект по умолчанию) (1) ->
+        (Целевой объект ClCompile) -> 
+          C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\src.c(1,10): fatal  error C1083: Не удается открыть файл включение: pthread.h: No such file or directory, [C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-e7rxct\\cmTC_ed036.vcxproj]
+        
+            Предупреждений: 0
+            Ошибок: 1
+        
+        Прошло времени 00:00:00.25
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "build-debug/_deps/glfw-src/CMakeLists.txt:48 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-52ptj8"
+      binary: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-52ptj8"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-52ptj8'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_b93aa.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.4.1+9a89d02ff for .NET Framework
+        Сборка начата 29.11.2026 22:08:12.
+        Проект "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\cmTC_b93aa.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\Debug\\".
+          Создание каталога "cmTC_b93aa.dir\\Debug\\cmTC_b93aa.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_b93aa.dir\\Debug\\cmTC_b93aa.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_b93aa.dir\\Debug\\\\" /Fd"cmTC_b93aa.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\CheckFunctionExists.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.34.31942 для x64
+          CheckFunctionExists.c
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_b93aa.dir\\Debug\\\\" /Fd"cmTC_b93aa.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\CheckFunctionExists.c"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\Debug\\cmTC_b93aa.exe" /INCREMENTAL /ILK:"cmTC_b93aa.dir\\Debug\\cmTC_b93aa.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-52ptj8/Debug/cmTC_b93aa.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-52ptj8/Debug/cmTC_b93aa.lib" /MACHINE:X64  /machine:x64 cmTC_b93aa.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: не удается открыть файл "pthreads.lib" [C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\cmTC_b93aa.vcxproj]
+        Сборка проекта "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\cmTC_b93aa.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+        
+        Ошибка сборки.
+        
+        "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\cmTC_b93aa.vcxproj" (целевой объект по умолчанию) (1) ->
+        (Целевой объект Link) -> 
+          LINK : fatal error LNK1104: не удается открыть файл "pthreads.lib" [C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-52ptj8\\cmTC_b93aa.vcxproj]
+        
+            Предупреждений: 0
+            Ошибок: 1
+        
+        Прошло времени 00:00:00.30
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "build-debug/_deps/glfw-src/CMakeLists.txt:48 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-j3wpf2"
+      binary: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-j3wpf2"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-j3wpf2'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_6ce07.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.4.1+9a89d02ff for .NET Framework
+        Сборка начата 29.11.2026 22:08:12.
+        Проект "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\cmTC_6ce07.vcxproj" в узле 1 (целевые объекты по умолчанию).
+        PrepareForBuild:
+          Создание каталога "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\Debug\\".
+          Создание каталога "cmTC_6ce07.dir\\Debug\\cmTC_6ce07.tlog\\".
+        InitializeBuildStatus:
+          Создание "cmTC_6ce07.dir\\Debug\\cmTC_6ce07.tlog\\unsuccessfulbuild", так как было задано "AlwaysCreate".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_6ce07.dir\\Debug\\\\" /Fd"cmTC_6ce07.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\CheckFunctionExists.c"
+          Оптимизирующий компилятор Microsoft (R) C/C++ версии 19.34.31942 для x64
+          CheckFunctionExists.c
+          (C) Корпорация Майкрософт (Microsoft Corporation).  Все права защищены.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_6ce07.dir\\Debug\\\\" /Fd"cmTC_6ce07.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\CheckFunctionExists.c"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\Debug\\cmTC_6ce07.exe" /INCREMENTAL /ILK:"cmTC_6ce07.dir\\Debug\\cmTC_6ce07.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-j3wpf2/Debug/cmTC_6ce07.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/CMakeFiles/CMakeScratch/TryCompile-j3wpf2/Debug/cmTC_6ce07.lib" /MACHINE:X64  /machine:x64 cmTC_6ce07.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: не удается открыть файл "pthread.lib" [C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\cmTC_6ce07.vcxproj]
+        Сборка проекта "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\cmTC_6ce07.vcxproj" завершена (целевые объекты по умолчанию) с ошибкой.
+        
+        Ошибка сборки.
+        
+        "C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\cmTC_6ce07.vcxproj" (целевой объект по умолчанию) (1) ->
+        (Целевой объект Link) -> 
+          LINK : fatal error LNK1104: не удается открыть файл "pthread.lib" [C:\\Users\\Дмитрий\\Desktop\\CG_LABS\\Lab_4\\build-debug\\CMakeFiles\\CMakeScratch\\TryCompile-j3wpf2\\cmTC_6ce07.vcxproj]
+        
+            Предупреждений: 0
+            Ошибок: 1
+        
+        Прошло времени 00:00:00.29
+        
+      exitCode: 1
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:114 (find_program)"
+    mode: "program"
+    variable: "GLSLC_FOUND"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "glslc"
+    candidate_directories:
+      - "C:/VulkanSDK/1.4.357.0/Bin/"
+      - "C:/Program Files (x86)/VMware/VMware Workstation/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2023.3.2/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/PyCharm 2024.3.4/bin/"
+      - "C:/Python311/"
+      - "C:/Python311/Scripts/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/WSL/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/vulkan-starter-app/bin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/sbin/"
+      - "C:/Program Files (x86)/vulkan-starter-app/"
+    searched_directories:
+      - "C:/VulkanSDK/1.4.357.0/Bin/glslc.com"
+    found: "C:/VulkanSDK/1.4.357.0/Bin/glslc.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\VulkanSDK\\1.4.357.0\\Bin"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\Program Files (x86)\\VMware\\VMware Workstation\\bin\\"
+        - "C:\\WINDOWS\\System32"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Program Files\\Tesseract-OCR"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\WSL\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2023.3.2\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\PyCharm 2024.3.4\\bin"
+        - "C:\\Python311\\"
+        - "C:\\Python311\\Scripts\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
+        - "C:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\\u0414\u043c\u0438\u0442\u0440\u0438\u0439\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/vulkan-starter-app"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/vulkan-starter-app"
+...

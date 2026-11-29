@@ -1,0 +1,47 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CMakePredefinedTargets", "CMakePredefinedTargets", "{82B92B11-F2FF-337B-A743-2E2BBE4462E5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ExternalProjectTargets", "ExternalProjectTargets", "{C01E1F50-CC00-311C-AA84-89DEADCAB3D0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "glm-populate", "ExternalProjectTargets\glm-populate", "{E42F4418-E99A-3F8C-96EE-BF709BE95110}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{8D27224A-0E71-3D41-99AC-C642887DD6B9}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8047AA8B-02EE-34FC-92D2-3876070D1242} = {8047AA8B-02EE-34FC-92D2-3876070D1242}
+		{F7DCEAB2-EB10-3565-A44D-346D4EDBC00F} = {F7DCEAB2-EB10-3565-A44D-346D4EDBC00F}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{8047AA8B-02EE-34FC-92D2-3876070D1242}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "glm-populate", "glm-populate.vcxproj", "{F7DCEAB2-EB10-3565-A44D-346D4EDBC00F}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8047AA8B-02EE-34FC-92D2-3876070D1242} = {8047AA8B-02EE-34FC-92D2-3876070D1242}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D27224A-0E71-3D41-99AC-C642887DD6B9}.Debug|x64.ActiveCfg = Debug|x64
+		{8047AA8B-02EE-34FC-92D2-3876070D1242}.Debug|x64.ActiveCfg = Debug|x64
+		{8047AA8B-02EE-34FC-92D2-3876070D1242}.Debug|x64.Build.0 = Debug|x64
+		{F7DCEAB2-EB10-3565-A44D-346D4EDBC00F}.Debug|x64.ActiveCfg = Debug|x64
+		{F7DCEAB2-EB10-3565-A44D-346D4EDBC00F}.Debug|x64.Build.0 = Debug|x64
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8D27224A-0E71-3D41-99AC-C642887DD6B9} = {82B92B11-F2FF-337B-A743-2E2BBE4462E5}
+		{8047AA8B-02EE-34FC-92D2-3876070D1242} = {82B92B11-F2FF-337B-A743-2E2BBE4462E5}
+		{E42F4418-E99A-3F8C-96EE-BF709BE95110} = {C01E1F50-CC00-311C-AA84-89DEADCAB3D0}
+		{F7DCEAB2-EB10-3565-A44D-346D4EDBC00F} = {E42F4418-E99A-3F8C-96EE-BF709BE95110}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81CCAB21-7030-340D-80F5-639D361E0AEE}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

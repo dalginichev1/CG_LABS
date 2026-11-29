@@ -1,0 +1,150 @@
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/tmp/imgui-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/tmp/imgui-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\imgui-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/tmp/imgui-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\imgui-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\imgui-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\imgui-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\4F627E9BCDAF047DD7E70436ED3C5960\IMGUI-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\Дмитрий\Desktop\CG_LABS\Lab_4\build-debug\_deps\imgui-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\BD1E215CAF48CC4EFAF4D5D6AD4F6E18\IMGUI-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/CMakeFiles/Debug/imgui-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\916A4DEDE8F45F78FF75D076D3987952\IMGUI-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild -BC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild --check-stamp-file C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/imgui-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

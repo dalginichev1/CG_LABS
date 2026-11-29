@@ -1,0 +1,10 @@
+^C:\USERS\ДМИТРИЙ\DESKTOP\CG_LABS\LAB_4\BUILD-DEBUG\_DEPS\STB-SUBBUILD\CMAKEFILES\0C1ABA2E4D8010BA2DB42D9CDF719012\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild -BC:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/stb-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

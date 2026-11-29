@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/7ffee0f6029736da6090f507ee18caca/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/70cec5f87637bf37be4285bcfe6aee57/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/\u0414\u043c\u0438\u0442\u0440\u0438\u0439/Desktop/CG_LABS/Lab_4/build-debug/_deps/glfw-subbuild/CMakeFiles/db3ed638c7819fb82878df7d77f7dc73/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

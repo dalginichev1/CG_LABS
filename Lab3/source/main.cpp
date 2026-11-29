@@ -85,7 +85,7 @@ constexpr char default_window_title[] = "Vulkan Starter App";
 
 GLFWwindow *glfw_window;
 
-} // namespace
+} 
 
 int main(int argc, char **argv) {
   int status = EXIT_SUCCESS;
@@ -166,8 +166,6 @@ int main(int argc, char **argv) {
 
     glfwPollEvents();
 
-    // prepare() ждёт fence предыдущего кадра, поэтому вызывается ДО update():
-    // иначе update() перезаписывал бы буферы, которые GPU ещё читает.
     graphics::internal::FrameData fd = graphics::internal::prepare();
 
     ImGui_ImplGlfw_NewFrame();

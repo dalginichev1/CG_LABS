@@ -1,0 +1,14 @@
+# Target labels
+ stb-populate
+# Source files and their labels
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/stb-populate
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/0c1aba2e4d8010ba2db42d9cdf719012/stb-populate.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/2a74c845fe91416c7898b399c5c5eb02/stb-populate-complete.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-build.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-configure.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-download.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-install.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-mkdir.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-patch.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-test.rule
+C:/Users/Дмитрий/Desktop/CG_LABS/Lab_4/build-debug/_deps/stb-subbuild/CMakeFiles/6d9cfce5f8617ab2aca192bbefa27ab9/stb-populate-update.rule
